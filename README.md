@@ -182,7 +182,7 @@ python3 -m http.server 8000
 Open for demo
 
 ```
-https://urban-waddle-5g56gxgvpxg9hv9w5-8000.app.github.dev/
+https://aeromind-edge.onrender.com/
 ```
 
 ---
